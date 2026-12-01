@@ -268,12 +268,12 @@
                 "oob": false,
                 "storage_pci": {
                     "drive1": {
-                        "name": "weka03",
+                        "name": "weka01",
                         "type": "NVME",
                         "size": 48
                     },
                     "drive2": {
-                        "name": "swap03",
+                        "name": "swap01",
                         "type": "NVME",
                         "size": 8
                     }
@@ -285,21 +285,16 @@
                 }
             },
             "hgx-su01-n02": {
-                "cpu": 2,
-                "memory": 2048,
-                "storage": 10,
+                "cpu": 6,
+                "memory": 24576,
+                "storage": 32,
                 "positioning": {
                     "x": 550,
                     "y": 825
                 },
                 "nic_model": "virtio",
-                "cpu_mode": "custom",
-                "cpu_options": [
-                    "popcnt",
-                    "sse4.1",
-                    "sse4.2",
-                    "ssse3"
-                ],
+                "cpu_mode": "host-passtrough",
+                "cpu_options": [],
                 "secureboot": false,
                 "os": "generic/ubuntu2404",
                 "management_interfaces": {
@@ -309,7 +304,18 @@
                     }
                 },
                 "oob": false,
-                "storage_pci": null,
+                "storage_pci": {
+                    "drive1": {
+                        "name": "weka02",
+                        "type": "NVME",
+                        "size": 48
+                    },
+                    "drive2": {
+                        "name": "swap02",
+                        "type": "NVME",
+                        "size": 8
+                    }
+                },
                 "pxehost": false,
                 "boot": "hd",
                 "features": {
@@ -317,21 +323,16 @@
                 }
             },
             "hgx-su01-n03": {
-                "cpu": 2,
-                "memory": 2048,
-                "storage": 10,
+                "cpu": 6,
+                "memory": 24576,
+                "storage": 32,
                 "positioning": {
                     "x": 765,
                     "y": 765
                 },
                 "nic_model": "virtio",
-                "cpu_mode": "custom",
-                "cpu_options": [
-                    "ssse3",
-                    "popcnt",
-                    "sse4.1",
-                    "sse4.2"
-                ],
+                "cpu_mode": "host-passthrough",
+                "cpu_options": [],
                 "secureboot": false,
                 "os": "generic/ubuntu2404",
                 "management_interfaces": {
@@ -341,7 +342,18 @@
                     }
                 },
                 "oob": false,
-                "storage_pci": null,
+                "storage_pci": {
+                    "drive1": {
+                        "name": "weka03",
+                        "type": "NVME",
+                        "size": 48
+                    },
+                    "drive2": {
+                        "name": "swap03",
+                        "type": "NVME",
+                        "size": 8
+                    }
+                },
                 "pxehost": false,
                 "boot": "hd",
                 "features": {
