@@ -266,7 +266,18 @@
                     }
                 },
                 "oob": false,
-                "storage_pci": null,
+                "storage_pci": {
+                    "drive1": {
+                        "name": "weka01",
+                        "type": "NVME",
+                        "size": 48
+                    },
+                    "drive2": {
+                        "name": "swap01",
+                        "type": "NVME",
+                        "size": 8
+                    }
+                },
                 "pxehost": false,
                 "boot": "hd",
                 "features": {
@@ -293,7 +304,18 @@
                     }
                 },
                 "oob": false,
-                "storage_pci": null,
+                "storage_pci": {
+                    "drive1": {
+                        "name": "weka02",
+                        "type": "NVME",
+                        "size": 48
+                    },
+                    "drive2": {
+                        "name": "swap02",
+                        "type": "NVME",
+                        "size": 8
+                    }
+                },
                 "pxehost": false,
                 "boot": "hd",
                 "features": {
@@ -319,8 +341,19 @@
                         "mac_address": "48:B0:2D:00:19:C8"
                     }
                 },
-                "oob": false,
-                "storage_pci": null,
+               "oob": false,
+                "storage_pci": {
+                    "drive1": {
+                        "name": "weka03",
+                        "type": "NVME",
+                        "size": 48
+                    },
+                    "drive2": {
+                        "name": "swap03",
+                        "type": "NVME",
+                        "size": 8
+                    }
+                },
                 "pxehost": false,
                 "boot": "hd",
                 "features": {
@@ -347,7 +380,18 @@
                     }
                 },
                 "oob": false,
-                "storage_pci": null,
+                "storage_pci": {
+                    "drive1": {
+                        "name": "weka04",
+                        "type": "NVME",
+                        "size": 48
+                    },
+                    "drive2": {
+                        "name": "swap04",
+                        "type": "NVME",
+                        "size": 8
+                    }
+                },
                 "pxehost": false,
                 "boot": "hd",
                 "features": {
@@ -374,7 +418,18 @@
                     }
                 },
                 "oob": false,
-                "storage_pci": null,
+                "storage_pci": {
+                    "drive1": {
+                        "name": "weka05",
+                        "type": "NVME",
+                        "size": 48
+                    },
+                    "drive2": {
+                        "name": "swap05",
+                        "type": "NVME",
+                        "size": 8
+                    }
+                },
                 "pxehost": false,
                 "boot": "hd",
                 "features": {
@@ -401,7 +456,18 @@
                     }
                 },
                 "oob": false,
-                "storage_pci": null,
+                "storage_pci": {
+                    "drive1": {
+                        "name": "weka06",
+                        "type": "NVME",
+                        "size": 48
+                    },
+                    "drive2": {
+                        "name": "swap06",
+                        "type": "NVME",
+                        "size": 8
+                    }
+                },
                 "pxehost": false,
                 "boot": "hd",
                 "features": {
@@ -428,7 +494,18 @@
                     }
                 },
                 "oob": false,
-                "storage_pci": null,
+                "storage_pci": {
+                    "drive1": {
+                        "name": "weka07",
+                        "type": "NVME",
+                        "size": 48
+                    },
+                    "drive2": {
+                        "name": "swap07",
+                        "type": "NVME",
+                        "size": 8
+                    }
+                },
                 "pxehost": false,
                 "boot": "hd",
                 "features": {
@@ -455,14 +532,24 @@
                     }
                 },
                 "oob": false,
-                "storage_pci": null,
+                "storage_pci": {
+                    "drive1": {
+                        "name": "weka08",
+                        "type": "NVME",
+                        "size": 48
+                    },
+                    "drive2": {
+                        "name": "swap08",
+                        "type": "NVME",
+                        "size": 8
+                    }
+                },
                 "pxehost": false,
                 "boot": "hd",
                 "features": {
                     "uefi": false
                 }
-            }
-        },
+            },
         "links": [
             [
                 {
