@@ -255,7 +255,7 @@
                     "y": 825
                 },
                 "nic_model": "virtio",
-                "cpu_mode": "custom",
+                "cpu_mode": "host-passthrough",
                 "cpu_options": [
                     "popcnt",
                     "sse4.1",
@@ -287,7 +287,7 @@
                     "y": 825
                 },
                 "nic_model": "virtio",
-                "cpu_mode": "custom",
+                "cpu_mode": "host-passthrough",
                 "cpu_options": [
                     "popcnt",
                     "sse4.1",
@@ -319,7 +319,7 @@
                     "y": 765
                 },
                 "nic_model": "virtio",
-                "cpu_mode": "custom",
+                "cpu_mode": "host-passthrough",
                 "cpu_options": [
                     "ssse3",
                     "popcnt",
@@ -351,7 +351,7 @@
                     "y": 825
                 },
                 "nic_model": "virtio",
-                "cpu_mode": "custom",
+                "cpu_mode": "host-passthrough",
                 "cpu_options": [
                     "ssse3",
                     "popcnt",
@@ -383,7 +383,7 @@
                     "y": 825
                 },
                 "nic_model": "virtio",
-                "cpu_mode": "custom",
+                "cpu_mode": "host-passthrough",
                 "cpu_options": [
                     "ssse3",
                     "popcnt",
@@ -415,7 +415,7 @@
                     "y": 765
                 },
                 "nic_model": "virtio",
-                "cpu_mode": "custom",
+                "cpu_mode": "host-passthrough",
                 "cpu_options": [
                     "ssse3",
                     "popcnt",
@@ -447,7 +447,7 @@
                     "y": 765
                 },
                 "nic_model": "virtio",
-                "cpu_mode": "custom",
+                "cpu_mode": "host-passthrough",
                 "cpu_options": [
                     "ssse3",
                     "popcnt",
@@ -479,7 +479,7 @@
                     "y": 765
                 },
                 "nic_model": "virtio",
-                "cpu_mode": "custom",
+                "cpu_mode": "host-passthrough",
                 "cpu_options": [
                     "ssse3",
                     "popcnt",
