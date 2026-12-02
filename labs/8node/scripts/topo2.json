@@ -268,12 +268,12 @@
                 "oob": false,
                 "storage_pci": {
                     "drive1": {
-                        "name": "weka03",
+                        "name": "weka01",
                         "type": "NVME",
                         "size": 48
                     },
                     "drive2": {
-                        "name": "swap03",
+                        "name": "swap01",
                         "type": "NVME",
                         "size": 8
                     }
@@ -293,13 +293,8 @@
                     "y": 825
                 },
                 "nic_model": "virtio",
-                "cpu_mode": "custom",
-                "cpu_options": [
-                    "popcnt",
-                    "sse4.1",
-                    "sse4.2",
-                    "ssse3"
-                ],
+                "cpu_mode": "host-passthrough",
+                "cpu_options": [],
                 "secureboot": false,
                 "os": "generic/ubuntu2404",
                 "management_interfaces": {
@@ -309,7 +304,18 @@
                     }
                 },
                 "oob": false,
-                "storage_pci": null,
+                "storage_pci": {
+                    "drive1": {
+                        "name": "weka02",
+                        "type": "NVME",
+                        "size": 48
+                    },
+                    "drive2": {
+                        "name": "swap02",
+                        "type": "NVME",
+                        "size": 8
+                    }
+                },
                 "pxehost": false,
                 "boot": "hd",
                 "features": {
@@ -325,13 +331,8 @@
                     "y": 765
                 },
                 "nic_model": "virtio",
-                "cpu_mode": "custom",
-                "cpu_options": [
-                    "ssse3",
-                    "popcnt",
-                    "sse4.1",
-                    "sse4.2"
-                ],
+                "cpu_mode": "host-passthrough",
+                "cpu_options": [],
                 "secureboot": false,
                 "os": "generic/ubuntu2404",
                 "management_interfaces": {
@@ -341,7 +342,18 @@
                     }
                 },
                 "oob": false,
-                "storage_pci": null,
+                "storage_pci": {
+                    "drive1": {
+                        "name": "weka03",
+                        "type": "NVME",
+                        "size": 48
+                    },
+                    "drive2": {
+                        "name": "swap03",
+                        "type": "NVME",
+                        "size": 8
+                    }
+                },
                 "pxehost": false,
                 "boot": "hd",
                 "features": {
@@ -357,13 +369,8 @@
                     "y": 825
                 },
                 "nic_model": "virtio",
-                "cpu_mode": "custom",
-                "cpu_options": [
-                    "ssse3",
-                    "popcnt",
-                    "sse4.1",
-                    "sse4.2"
-                ],
+                "cpu_mode": "host-passthrough",
+                "cpu_options": [],
                 "secureboot": false,
                 "os": "generic/ubuntu2404",
                 "management_interfaces": {
@@ -373,7 +380,18 @@
                     }
                 },
                 "oob": false,
-                "storage_pci": null,
+                "storage_pci": {
+                    "drive1": {
+                        "name": "weka04",
+                        "type": "NVME",
+                        "size": 48
+                    },
+                    "drive2": {
+                        "name": "swap04",
+                        "type": "NVME",
+                        "size": 8
+                    }
+                },
                 "pxehost": false,
                 "boot": "hd",
                 "features": {
@@ -389,13 +407,8 @@
                     "y": 825
                 },
                 "nic_model": "virtio",
-                "cpu_mode": "custom",
-                "cpu_options": [
-                    "ssse3",
-                    "popcnt",
-                    "sse4.1",
-                    "sse4.2"
-                ],
+                "cpu_mode": "host-passthrough",
+                "cpu_options": [],
                 "secureboot": false,
                 "os": "generic/ubuntu2404",
                 "management_interfaces": {
@@ -405,7 +418,18 @@
                     }
                 },
                 "oob": false,
-                "storage_pci": null,
+                "storage_pci": {
+                    "drive1": {
+                        "name": "weka05",
+                        "type": "NVME",
+                        "size": 48
+                    },
+                    "drive2": {
+                        "name": "swap05",
+                        "type": "NVME",
+                        "size": 8
+                    }
+                },
                 "pxehost": false,
                 "boot": "hd",
                 "features": {
@@ -421,13 +445,8 @@
                     "y": 765
                 },
                 "nic_model": "virtio",
-                "cpu_mode": "custom",
-                "cpu_options": [
-                    "ssse3",
-                    "popcnt",
-                    "sse4.1",
-                    "sse4.2"
-                ],
+                "cpu_mode": "host-passthrough",
+                "cpu_options": [],
                 "secureboot": false,
                 "os": "generic/ubuntu2404",
                 "management_interfaces": {
@@ -437,7 +456,18 @@
                     }
                 },
                 "oob": false,
-                "storage_pci": null,
+                "storage_pci": {
+                    "drive1": {
+                        "name": "weka06",
+                        "type": "NVME",
+                        "size": 48
+                    },
+                    "drive2": {
+                        "name": "swap06",
+                        "type": "NVME",
+                        "size": 8
+                    }
+                },
                 "pxehost": false,
                 "boot": "hd",
                 "features": {
@@ -453,13 +483,8 @@
                     "y": 765
                 },
                 "nic_model": "virtio",
-                "cpu_mode": "custom",
-                "cpu_options": [
-                    "ssse3",
-                    "popcnt",
-                    "sse4.1",
-                    "sse4.2"
-                ],
+                "cpu_mode": "host-passthrough",
+                "cpu_options": [],
                 "secureboot": false,
                 "os": "generic/ubuntu2404",
                 "management_interfaces": {
@@ -469,7 +494,18 @@
                     }
                 },
                 "oob": false,
-                "storage_pci": null,
+                "storage_pci": {
+                    "drive1": {
+                        "name": "weka07",
+                        "type": "NVME",
+                        "size": 48
+                    },
+                    "drive2": {
+                        "name": "swap07",
+                        "type": "NVME",
+                        "size": 8
+                    }
+                },
                 "pxehost": false,
                 "boot": "hd",
                 "features": {
@@ -485,13 +521,8 @@
                     "y": 765
                 },
                 "nic_model": "virtio",
-                "cpu_mode": "custom",
-                "cpu_options": [
-                    "ssse3",
-                    "popcnt",
-                    "sse4.1",
-                    "sse4.2"
-                ],
+                "cpu_mode": "host-passthrough",
+                "cpu_options": [],
                 "secureboot": false,
                 "os": "generic/ubuntu2404",
                 "management_interfaces": {
@@ -501,14 +532,24 @@
                     }
                 },
                 "oob": false,
-                "storage_pci": null,
+                "storage_pci": {
+                    "drive1": {
+                        "name": "weka08",
+                        "type": "NVME",
+                        "size": 48
+                    },
+                    "drive2": {
+                        "name": "swap08",
+                        "type": "NVME",
+                        "size": 8
+                    }
+                },
                 "pxehost": false,
                 "boot": "hd",
                 "features": {
                     "uefi": false
                 }
-            }
-        },
+            },
         "links": [
             [
                 {
