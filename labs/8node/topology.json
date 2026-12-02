@@ -247,9 +247,9 @@
                 }
             },
             "hgx-su01-n01": {
-                "cpu": 2,
-                "memory": 2048,
-                "storage": 10,
+                "cpu": 6,
+                "memory": 24576,
+                "storage": 32,
                 "positioning": {
                     "x": 275,
                     "y": 825
@@ -285,9 +285,9 @@
                 }
             },
             "hgx-su01-n02": {
-                "cpu": 2,
-                "memory": 2048,
-                "storage": 10,
+                "cpu": 6,
+                "memory": 24576,
+                "storage": 32,
                 "positioning": {
                     "x": 550,
                     "y": 825
@@ -323,9 +323,9 @@
                 }
             },
             "hgx-su01-n03": {
-                "cpu": 2,
-                "memory": 2048,
-                "storage": 10,
+                "cpu": 6,
+                "memory": 24576,
+                "storage": 32,
                 "positioning": {
                     "x": 765,
                     "y": 765
@@ -361,9 +361,9 @@
                 }
             },
             "hgx-su01-n04": {
-                "cpu": 2,
-                "memory": 2048,
-                "storage": 10,
+                "cpu": 6,
+                "memory": 24576,
+                "storage": 32,
                 "positioning": {
                     "x": 1100,
                     "y": 825
@@ -399,9 +399,9 @@
                 }
             },
             "hgx-su01-n05": {
-                "cpu": 2,
-                "memory": 2048,
-                "storage": 10,
+                "cpu": 6,
+                "memory": 24576,
+                "storage": 32,
                 "positioning": {
                     "x": 1375,
                     "y": 825
@@ -437,9 +437,9 @@
                 }
             },
             "hgx-su01-n06": {
-                "cpu": 2,
-                "memory": 2048,
-                "storage": 10,
+                "cpu": 6,
+                "memory": 24576,
+                "storage": 32,
                 "positioning": {
                     "x": 1530,
                     "y": 765
@@ -475,9 +475,9 @@
                 }
             },
             "hgx-su01-n07": {
-                "cpu": 2,
-                "memory": 2048,
-                "storage": 10,
+                "cpu": 6,
+                "memory": 24576,
+                "storage": 32,
                 "positioning": {
                     "x": 1785,
                     "y": 765
@@ -513,9 +513,9 @@
                 }
             },
             "hgx-su01-n08": {
-                "cpu": 2,
-                "memory": 2048,
-                "storage": 10,
+                "cpu": 6,
+                "memory": 24576,
+                "storage": 32,
                 "positioning": {
                     "x": 2040,
                     "y": 765
