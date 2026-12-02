@@ -256,12 +256,7 @@
                 },
                 "nic_model": "virtio",
                 "cpu_mode": "host-passthrough",
-                "cpu_options": [
-                    "popcnt",
-                    "sse4.1",
-                    "sse4.2",
-                    "ssse3"
-                ],
+                "cpu_options": [],
                 "secureboot": false,
                 "os": "generic/ubuntu2404",
                 "management_interfaces": {
@@ -288,12 +283,7 @@
                 },
                 "nic_model": "virtio",
                 "cpu_mode": "host-passthrough",
-                "cpu_options": [
-                    "popcnt",
-                    "sse4.1",
-                    "sse4.2",
-                    "ssse3"
-                ],
+                "cpu_options": [],
                 "secureboot": false,
                 "os": "generic/ubuntu2404",
                 "management_interfaces": {
@@ -320,12 +310,7 @@
                 },
                 "nic_model": "virtio",
                 "cpu_mode": "host-passthrough",
-                "cpu_options": [
-                    "ssse3",
-                    "popcnt",
-                    "sse4.1",
-                    "sse4.2"
-                ],
+                "cpu_options": [],
                 "secureboot": false,
                 "os": "generic/ubuntu2404",
                 "management_interfaces": {
@@ -352,12 +337,7 @@
                 },
                 "nic_model": "virtio",
                 "cpu_mode": "host-passthrough",
-                "cpu_options": [
-                    "ssse3",
-                    "popcnt",
-                    "sse4.1",
-                    "sse4.2"
-                ],
+                "cpu_options": [],
                 "secureboot": false,
                 "os": "generic/ubuntu2404",
                 "management_interfaces": {
@@ -384,12 +364,7 @@
                 },
                 "nic_model": "virtio",
                 "cpu_mode": "host-passthrough",
-                "cpu_options": [
-                    "ssse3",
-                    "popcnt",
-                    "sse4.1",
-                    "sse4.2"
-                ],
+                "cpu_options": [],
                 "secureboot": false,
                 "os": "generic/ubuntu2404",
                 "management_interfaces": {
@@ -416,12 +391,7 @@
                 },
                 "nic_model": "virtio",
                 "cpu_mode": "host-passthrough",
-                "cpu_options": [
-                    "ssse3",
-                    "popcnt",
-                    "sse4.1",
-                    "sse4.2"
-                ],
+                "cpu_options": [],
                 "secureboot": false,
                 "os": "generic/ubuntu2404",
                 "management_interfaces": {
@@ -448,12 +418,7 @@
                 },
                 "nic_model": "virtio",
                 "cpu_mode": "host-passthrough",
-                "cpu_options": [
-                    "ssse3",
-                    "popcnt",
-                    "sse4.1",
-                    "sse4.2"
-                ],
+                "cpu_options": [],
                 "secureboot": false,
                 "os": "generic/ubuntu2404",
                 "management_interfaces": {
@@ -480,12 +445,7 @@
                 },
                 "nic_model": "virtio",
                 "cpu_mode": "host-passthrough",
-                "cpu_options": [
-                    "ssse3",
-                    "popcnt",
-                    "sse4.1",
-                    "sse4.2"
-                ],
+                "cpu_options": [],
                 "secureboot": false,
                 "os": "generic/ubuntu2404",
                 "management_interfaces": {
